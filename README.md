@@ -1,5 +1,6 @@
 # Eric Azibataram
 
+[![CoderCard for @Eric Azibataram](https://coderlegion.com/codercard/Eric+Azibataram.svg)](https://coderlegion.com/user/Eric+Azibataram?ref=5813&utm_source=codercard&utm_medium=embed)
 **Full-Stack Web Developer | Graphic Designer | Digital Content Creator**
 
 📍 Bayelsa State, Nigeria | 🌐 [https://ericazibataramconsultancy.name.ng) | 💼 [LinkedIn] (https://www.linkedin.com/in/eric-azibataram-3168012b0?utm_source=share_via&utm_content=profile&utm_medium=member_android) | ✍️ [Medium](https://medium.com/@ericazibataram) | 💻 [https://dev.to/ericazibataram24coder)
